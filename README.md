@@ -1,1 +1,1 @@
-My complete implementations of UCB's CS188 (Intro to AI).
+My complete implementation of UCB CS188 Projects (Intro to AI).
